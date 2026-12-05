@@ -2,7 +2,7 @@
 
 Upscale photos and artwork on your own PC. This app runs a local model, so nothing is uploaded and there is no limit on how many images you process. Pick a file, choose 2x or 4x, press Start.
 
-[![Release](https://img.shields.io/github/v/release/nordbyte/ai-image-upscaler?color=2ea44f&label=release)](https://github.com/nordbyte/ai-image-upscaler/releases/latest)
+[![Release](https://img.shields.io/github/v/release/Onyxoacolander/ai-image-upscaler?color=2ea44f&label=release)](https://github.com/Onyxoacolander/ai-image-upscaler/releases/latest)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D6?logo=windows&logoColor=white)](https://github.com/nordbyte/ai-image-upscaler/releases/latest)
 
