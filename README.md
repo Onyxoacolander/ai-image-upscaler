@@ -166,3 +166,4 @@ Yes, it falls back to CPU. It is slower but the result is the same.
 MIT. See [LICENSE](LICENSE).
 
 Results vary by source. A good photo upscales better than a bad one.
+ 
